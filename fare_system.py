@@ -1,5 +1,6 @@
 # CS3 Pair Assessment: Fare System
-# Authors: De Anas Dylan Gabriel C.
+# Authors: Mars Lenar V. Caras
+           De Anas Dylan Gabriel C.
 # Section: 9-Lithium
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
